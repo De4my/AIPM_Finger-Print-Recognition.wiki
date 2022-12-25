@@ -13,3 +13,8 @@ Our fingerprint recognition system, a system that provides solid security featur
  * MUHAMMAD FIRDAUS AIMAN BIN MOHD YASIN B032120050
  * BAN LI XIAN B032020019
  * PARSAD A/L RAGUNATHAN B032120063
+
+###Objectives:
+* To increase security features for related company
+* To create a system that recognize fingerprint pattern
+
